@@ -15,7 +15,7 @@ Paintingstack is a software studio in Chile. We design and build our own apps fo
 </td>
 <td>
 
-The grid method, digital. A grid over any reference photo so the proportions land on canvas, panel, or paper, with custom colors, diagonals, and value studies, exported up to 4096px.
+A drawing grid that scales any photo to your canvas, square by square.
 
 </td>
 </tr>
@@ -26,29 +26,7 @@ The grid method, digital. A grid over any reference photo so the proportions lan
 </td>
 <td>
 
-Photograph anything and see the structure underneath: the palette with proportions, color harmony, warm and cool temperature, value. Nothing leaves the device.
-
-</td>
-</tr>
-<tr>
-<td width="140" align="center">
-  <a href="https://paintingstack.com/trazu"><img src="icons/trazu.jpg" width="72" alt="Trazu" /></a><br />
-  <a href="https://paintingstack.com/trazu"><b>Trazu</b></a>
-</td>
-<td>
-
-Painting with paint physics. Brushes load, deplete, and mix wet color on the canvas, across nine mediums and twelve papers.
-
-</td>
-</tr>
-<tr>
-<td width="140" align="center">
-  <a href="https://paintingstack.com/koadro"><img src="icons/koadro.jpg" width="72" alt="Koadro" /></a><br />
-  <a href="https://paintingstack.com/koadro"><b>Koadro</b></a>
-</td>
-<td>
-
-Any image into pixel art in a palette you pick, by honest downscaling instead of a redraw, so what comes out is what went in.
+Color analysis for any image. See its palette, harmony, temperature, and value.
 
 </td>
 </tr>
@@ -59,18 +37,29 @@ Any image into pixel art in a palette you pick, by honest downscaling instead of
 </td>
 <td>
 
-Any photo into a line drawing, drawn stroke by stroke with an instrument you choose, fineliner through charcoal to silverpoint, instead of run through a filter.
+Turn any photo into a line drawing on your chosen paper. Trace, print, or color it.
 
 </td>
 </tr>
 <tr>
 <td width="140" align="center">
-  <a href="https://paintingstack.com/mintza"><img src="icons/mintza.jpg" width="72" alt="Mintza" /></a><br />
-  <a href="https://paintingstack.com/mintza"><b>Mintza</b></a>
+  <a href="https://paintingstack.com/koadro"><img src="icons/koadro.jpg" width="72" alt="Koadro" /></a><br />
+  <a href="https://paintingstack.com/koadro"><b>Koadro</b></a>
 </td>
 <td>
 
-Speak a new language out loud with a bilingual AI teacher that talks back like a person and switches to your own language when you get stuck. Fifteen languages.
+Real pixel art from any photo, in your colors, at the size you'll print or stitch it.
+
+</td>
+</tr>
+<tr>
+<td width="140" align="center">
+  <a href="https://paintingstack.com/trazu"><img src="icons/trazu.jpg" width="72" alt="Trazu" /></a><br />
+  <a href="https://paintingstack.com/trazu"><b>Trazu</b></a>
+</td>
+<td>
+
+Paint with real paint, and check your values and composition as you go.
 
 </td>
 </tr>
@@ -81,7 +70,51 @@ Speak a new language out loud with a bilingual AI teacher that talks back like a
 </td>
 <td>
 
-Bodyweight training tracked rep by rep: push-ups, squats, planks, pull-ups, lunges, burpees. No account, works offline.
+Count push-ups and pull-ups set by set, and watch your daily total rise.
+
+</td>
+</tr>
+<tr>
+<td width="140" align="center">
+  <a href="https://paintingstack.com/strelo"><img src="icons/strelo.jpg" width="72" alt="Strelo" /></a><br />
+  <a href="https://paintingstack.com/strelo"><b>Strelo</b></a>
+</td>
+<td>
+
+Draw logos, icons and stickers that stay sharp, from a label to a banner.
+
+</td>
+</tr>
+<tr>
+<td width="140" align="center">
+  <a href="https://paintingstack.com/denku"><img src="icons/denku.jpg" width="72" alt="Denku" /></a><br />
+  <a href="https://paintingstack.com/denku"><b>Denku</b></a>
+</td>
+<td>
+
+Logic puzzles and short games for memory, math and focus, with hints that teach.
+
+</td>
+</tr>
+<tr>
+<td width="140" align="center">
+  <a href="https://paintingstack.com/ritoko"><img src="icons/ritoko.jpg" width="72" alt="Ritoko" /></a><br />
+  <a href="https://paintingstack.com/ritoko"><b>Ritoko</b></a>
+</td>
+<td>
+
+Make your photos look the way you saw them, with better light and color.
+
+</td>
+</tr>
+<tr>
+<td width="140" align="center">
+  <a href="https://paintingstack.com/sanko"><img src="icons/sanko.jpg" width="72" alt="Sanko" /></a><br />
+  <a href="https://paintingstack.com/sanko"><b>Sanko</b></a>
+</td>
+<td>
+
+See where the Sun will be at your place, drawn over your real view, any day of the year.
 
 </td>
 </tr>
